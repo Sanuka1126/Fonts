@@ -3,14 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FONTS BY SANUKA - 20+ Styles</title>
+<title>FONTS BY SANUKA - Premium Stylish Fonts</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Bebas+Neue&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
 body{color:white;overflow-x:hidden;background:#0a0a0a}
-/* BACKGROUND - Oya upload karana photo eka */
 body::before{content:'';position:fixed;inset:0;background:url('background.jpg') center/cover no-repeat;filter:brightness(.35);z-index:-1}
-/* LOADING */
 #loader{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#000;transition:.6s}
 #loader.hide{opacity:0;visibility:hidden}
 #loader img{width:150px;height:150px;object-fit:cover;border-radius:50%;border:3px solid #a855f7;box-shadow:0 0 40px #a855f7}
@@ -19,11 +17,9 @@ body::before{content:'';position:fixed;inset:0;background:url('background.jpg') 
 .loader-bar{width:240px;height:5px;background:#222;border-radius:10px;margin-top:18px;overflow:hidden}
 #fill{height:100%;width:0%;background:linear-gradient(90deg,#a855f7,#ec4899);transition:.2s}
 #loadText{margin-top:10px;color:#888;font-size:13px;letter-spacing:2px}
-/* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;padding:16px 5%;background:rgba(0,0,0,.65);backdrop-filter:blur(12px)}
 .logo{font-weight:800;font-size:22px}.logo span{color:#a855f7}
 nav a{color:#ccc;text-decoration:none;margin-left:18px;font-size:14px}
-/* HERO */
 .hero{min-height:90vh;display:flex;flex-direction:column;justify-content:center;padding:130px 5% 40px;text-align:center;align-items:center}
 .hero h1{font-size:clamp(48px,9vw,100px);line-height:.95;font-weight:800}
 .hero h1 span{background:linear-gradient(90deg,#a855f7,#ec4899,#f59e0b);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
@@ -31,7 +27,6 @@ nav a{color:#ccc;text-decoration:none;margin-left:18px;font-size:14px}
 .type-box{width:100%;max-width:700px;margin-top:25px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:6px;border-radius:16px;display:flex;backdrop-filter:blur(10px)}
 .type-box input{flex:1;background:transparent;border:none;outline:none;color:white;padding:14px 16px;font-size:17px}
 .type-box button{background:#a855f7;color:white;border:none;padding:14px 24px;border-radius:12px;font-weight:700;cursor:pointer}
-/* GRID */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding:20px 5% 80px}
 .card{background:rgba(20,20,20,.85);border:1px solid #333;border-radius:20px;padding:22px;backdrop-filter:blur(10px);opacity:0;transform:translateX(-60px);transition:.6s}
 .card.show{opacity:1;transform:translateX(0)}
@@ -58,7 +53,7 @@ footer{text-align:center;padding:25px;color:#888;border-top:1px solid #333;backg
 
 <section class="hero">
   <h1>FIND YOUR<br><span>PERFECT FONT.</span></h1>
-  <p>Type anything below. It will instantly convert to 20+ premium stylish fonts. Copy and paste anywhere - WhatsApp, Instagram, TikTok, Gaming Names!</p>
+  <p>Type anything below. It will instantly convert to 40 premium stylish fonts. Copy and paste anywhere - WhatsApp, Instagram, TikTok, Gaming Names!</p>
   <div class="type-box"><input id="inputText" value="Sanuka" placeholder="Type your name here..."><button onclick="render()">Convert</button></div>
   <p style="font-size:13px;color:#aaa;margin-top:12px">Try: Your Name, Gaming Name, Bio, Caption</p>
 </section>
@@ -67,7 +62,6 @@ footer{text-align:center;padding:25px;color:#888;border-top:1px solid #333;backg
 <footer>© 2026 FONTS BY SANUKA • Made with Love in Sri Lanka 🇱🇰 • All Fonts Free</footer>
 
 <script>
-// UNICODE MAPS
 const maps = {
   bold: {a:'𝐚',b:'𝐛',c:'𝐜',d:'𝐝',e:'𝐞',f:'𝐟',g:'𝐠',h:'𝐡',i:'𝐢',j:'𝐣',k:'𝐤',l:'𝐥',m:'𝐦',n:'𝐧',o:'𝐨',p:'𝐩',q:'𝐪',r:'𝐫',s:'𝐬',t:'𝐭',u:'𝐮',v:'𝐯',w:'𝐰',x:'𝐱',y:'𝐲',z:'𝐳',A:'𝐀',B:'𝐁',C:'𝐂',D:'𝐃',E:'𝐄',F:'𝐅',G:'𝐆',H:'𝐇',I:'𝐈',J:'𝐉',K:'𝐊',L:'𝐋',M:'𝐌',N:'𝐍',O:'𝐎',P:'𝐏',Q:'𝐐',R:'𝐑',S:'𝐒',T:'𝐓',U:'𝐔',V:'𝐕',W:'𝐖',X:'𝐗',Y:'𝐘',Z:'𝐙',0:'𝟎',1:'𝟏',2:'𝟐',3:'𝟑',4:'𝟒',5:'𝟓',6:'𝟔',7:'𝟕',8:'𝟖',9:'𝟗'},
   italic: {a:'𝘢',b:'𝘣',c:'𝘤',d:'𝘥',e:'𝘦',f:'𝘧',g:'𝘨',h:'𝘩',i:'𝘪',j:'𝘫',k:'𝘬',l:'𝘭',m:'𝘮',n:'𝘯',o:'𝘰',p:'𝘱',q:'𝘲',r:'𝘳',s:'𝘴',t:'𝘵',u:'𝘶',v:'𝘷',w:'𝘸',x:'𝘹',y:'𝘺',z:'𝘻',A:'𝘈',B:'𝘉',C:'𝘊',D:'𝘋',E:'𝘌',F:'𝘍',G:'𝘎',H:'𝘏',I:'𝘐',J:'𝘑',K:'𝘒',L:'𝘓',M:'𝘔',N:'𝘕',O:'𝘖',P:'𝘗',Q:'𝘘',R:'𝘙',S:'𝘚',T:'𝘛',U:'𝘜',V:'𝘝',W:'𝘞',X:'𝘟',Y:'𝘠',Z:'𝘡'},
@@ -77,11 +71,6 @@ const maps = {
   serif: {a:'𝐚',b:'𝐛',c:'𝐜',d:'𝐝',e:'𝐞',f:'𝐟',g:'𝐠',h:'𝐡',i:'𝐢',j:'𝐣',k:'𝐤',l:'𝐥',m:'𝐦',n:'𝐧',o:'𝐨',p:'𝐩',q:'𝐪',r:'𝐫',s:'𝐬',t:'𝐭',u:'𝐮',v:'𝐯',w:'𝐰',x:'𝐱',y:'𝐲',z:'𝐳',A:'𝐀',B:'𝐁',C:'𝐂',D:'𝐃',E:'𝐄',F:'𝐅',G:'𝐆',H:'𝐇',I:'𝐈',J:'𝐉',K:'𝐊',L:'𝐋',M:'𝐌',N:'𝐍',O:'𝐎',P:'𝐏',Q:'𝐐',R:'𝐑',S:'𝐒',T:'𝐓',U:'𝐔',V:'𝐕',W:'𝐖',X:'𝐗',Y:'𝐘',Z:'𝐙'},
   medieval: {a:'𝔞',b:'𝔟',c:'𝔠',d:'𝔡',e:'𝔢',f:'𝔣',g:'𝔤',h:'𝔥',i:'𝔦',j:'𝔧',k:'𝔨',l:'𝔩',m:'𝔪',n:'𝔫',o:'𝔬',p:'𝔭',q:'𝔮',r:'𝔯',s:'𝔰',t:'𝔱',u:'𝔲',v:'𝔳',w:'𝔴',x:'𝔵',y:'𝔶',z:'𝔷',A:'𝔄',B:'𝔅',C:'ℭ',D:'𝔇',E:'𝔈',F:'𝔉',G:'𝔊',H:'ℌ',I:'ℑ',J:'𝔍',K:'𝔎',L:'𝔏',M:'𝔐',N:'𝔑',O:'𝔒',P:'𝔓',Q:'𝔔',R:'ℜ',S:'𝔖',T:'𝔗',U:'𝔘',V:'𝔙',W:'𝔚',X:'𝔛',Y:'𝔜',Z:'ℨ'}
 };
-function convert(text, type){
-  if(type==='button') return text.split('').map(c=>c===' '?' ':`🇧🇺🇹🇹🇴🇳`.includes(c)?c:`🇦🇧🇨🇩🇪🇫🇬🇭🇮🇯🇰🇱🇲🇳🇴🇵🇶🇷🇸🇹🇺🇻🇼🇽🇾🇿`[0] ).join(''); // fallback handled below
-  return text;
-}
-// SIMPLE + SPECIAL STYLES - Direct Unicode
 const styles = [
   {name:"Bold", fn:t=>t.split('').map(c=>maps.bold[c]||c).join('')},
   {name:"Italic", fn:t=>t.split('').map(c=>maps.italic[c]||c).join('')},
@@ -106,7 +95,22 @@ const styles = [
   {name:"Travel", fn:t=>t.split('').map(c=>({a:'Γ',b:'Я',c:'Д',d:'∇',e:'Ξ',f:'Ł',g:'G',h:'H',i:'I',j:'J',k:'K',l:'L',m:'M',n:'N',o:'O',p:'P',q:'Q',r:'Я',s:'S',t:'T',u:'U',v:'V',w:'W',x:'X',y:'Y',z:'Z',A:'Γ',B:'Я',C:'Д',D:'∇',E:'Ξ',F:'Ł',G:'G',H:'H',I:'I',J:'J',K:'K',L:'L',M:'M',N:'N',O:'O',P:'P',Q:'Q',R:'Я',S:'S',T:'T',U:'U',V:'V',W:'W',X:'X',Y:'Y',Z:'Z'}[c]||c)).join('')},
   {name:"Goddess", fn:t=>t.split('').map(c=>({a:'Ｇ',b:'✿',c:'d',d:'d',e:'㉫',f:'＄',g:'＄',h:'h',i:'i',j:'j',k:'k',l:'l',m:'m',n:'n',o:'o',p:'p',q:'q',r:'r',s:'＄',t:'t',u:'u',v:'v',w:'w',x:'x',y:'y',z:'z'}[c.toLowerCase()]||c)).join('')},
   {name:"Tomorrow", fn:t=>t.split('').map(c=>({a:'†',b:'◎',c:'η',d:'◎',e:'ґ',f:'ґ',g:'◎',h:'ẘ',i:'◎',j:'j',k:'k',l:'l',m:'m',n:'n',o:'◎',p:'p',q:'q',r:'ґ',s:'s',t:'†',u:'υ',v:'v',w:'ẘ',x:'x',y:'y',z:'z'}[c.toLowerCase()]||c)).join('')},
-  {name:"Mellow", fn:t=>t.split('').map(c=>({a:''丹,b:'乃',c:'匚',d:'刀',e:'モ',f:'下',g:'ム',h:'卄',i:'工',j:'Ｊ',k:'Ｋ',l:'ㄥ',m:'爪',n:'れ',o:'口',p:'ㄗ',q:'Ｑ',r:'尺',s:'Ｓ',t:'匕',u:'∪',v:'∨',w:'山',x:'メ',y:'ㄚ',z:'乙'}[c.toLowerCase()]||c)).join('')},
+  {name:"Bold Italic", fn:t=>t.split('').map(c=>({a:'𝒂',b:'𝒃',c:'𝒄',d:'𝒅',e:'𝒆',f:'𝒇',g:'𝒈',h:'𝒉',i:'𝒊',j:'𝒋',k:'𝒌',l:'𝒍',m:'𝒎',n:'𝒏',o:'𝒐',p:'𝒑',q:'𝒒',r:'𝒓',s:'𝒔',t:'𝒕',u:'𝒖',v:'𝒗',w:'𝒘',x:'𝒙',y:'𝒚',z:'𝒛',A:'𝑨',B:'𝑩',C:'𝑪',D:'𝑫',E:'𝑬',F:'𝑭',G:'𝑮',H:'𝑯',I:'𝑰',J:'𝑱',K:'𝑲',L:'𝑳',M:'𝑴',N:'𝑵',O:'𝑶',P:'𝑷',Q:'𝑸',R:'𝑹',S:'𝑺',T:'𝑻',U:'𝑼',V:'𝑽',W:'𝑾',X:'𝑿',Y:'𝒀',Z:'𝒁'}[c]||c)).join('')},
+  {name:"Script Cursive", fn:t=>t.split('').map(c=>({a:'𝒶',b:'𝒷',c:'𝒸',d:'𝒹',e:'ℯ',f:'𝒻',g:'ℊ',h:'𝒽',i:'𝒾',j:'𝒿',k:'𝓀',l:'𝓁',m:'𝓂',n:'𝓃',o:'ℴ',p:'𝓅',q:'𝓆',r:'𝓇',s:'𝓈',t:'𝓉',u:'𝓊',v:'𝓋',w:'𝓌',x:'𝓍',y:'𝓎',z:'𝓏',A:'𝒜',B:'ℬ',C:'𝒞',D:'𝒟',E:'ℰ',F:'ℱ',G:'𝒢',H:'ℋ',I:'ℐ',J:'𝒥',K:'𝒦',L:'ℒ',M:'ℳ',N:'𝒩',O:'𝒪',P:'𝒫',Q:'𝒬',R:'ℛ',S:'𝒮',T:'𝒯',U:'𝒰',V:'𝒱',W:'𝒲',X:'𝒳',Y:'𝒴',Z:'𝒵'}[c]||c)).join('')},
+  {name:"Script Bold", fn:t=>t.split('').map(c=>({a:'𝓪',b:'𝓫',c:'𝓬',d:'𝓭',e:'𝓮',f:'𝓯',g:'𝓰',h:'𝓱',i:'𝓲',j:'𝓳',k:'𝓴',l:'𝓵',m:'𝓶',n:'𝓷',o:'𝓸',p:'𝓹',q:'𝓺',r:'𝓻',s:'𝓼',t:'𝓽',u:'𝓾',v:'𝓿',w:'𝔀',x:'𝔁',y:'𝔂',z:'𝔃',A:'𝓐',B:'𝓑',C:'𝓒',D:'𝓓',E:'𝓔',F:'𝓕',G:'𝓖',H:'𝓗',I:'𝓘',J:'𝓙',K:'𝓚',L:'𝓛',M:'𝓜',N:'𝓝',O:'𝓞',P:'𝓟',Q:'𝓠',R:'𝓡',S:'𝓢',T:'𝓣',U:'𝓤',V:'𝓥',W:'𝓦',X:'𝓧',Y:'𝓨',Z:'𝓩'}[c]||c)).join('')},
+  {name:"Fraktur Bold", fn:t=>t.split('').map(c=>({a:'𝖆',b:'𝖇',c:'𝖈',d:'𝖉',e:'𝖊',f:'𝖋',g:'𝖌',h:'𝖍',i:'𝖎',j:'𝖏',k:'𝖐',l:'𝖑',m:'𝖒',n:'𝖓',o:'𝖔',p:'𝖕',q:'𝖖',r:'𝖗',s:'𝖘',t:'𝖙',u:'𝖚',v:'𝖛',w:'𝖜',x:'𝖝',y:'𝖞',z:'𝖟',A:'𝕬',B:'𝕭',C:'𝕮',D:'𝕯',E:'𝕰',F:'𝕱',G:'𝕲',H:'𝕳',I:'𝕴',J:'𝕵',K:'𝕶',L:'𝕷',M:'𝕸',N:'𝕹',O:'𝕺',P:'𝕻',Q:'𝕼',R:'𝕽',S:'𝕾',T:'𝕿',U:'𝖀',V:'𝖁',W:'𝖂',X:'𝖃',Y:'𝖄',Z:'𝖅'}[c]||c)).join('')},
+  {name:"Sans Bold", fn:t=>t.split('').map(c=>({a:'𝗮',b:'𝗯',c:'𝗰',d:'𝗱',e:'𝗲',f:'𝗳',g:'𝗴',h:'𝗵',i:'𝗶',j:'𝗷',k:'𝗸',l:'𝗹',m:'𝗺',n:'𝗻',o:'𝗼',p:'𝗽',q:'𝗾',r:'𝗿',s:'𝘀',t:'𝘁',u:'𝘂',v:'𝘃',w:'𝘄',x:'𝘅',y:'𝘆',z:'𝘇',A:'𝗔',B:'𝗕',C:'𝗖',D:'𝗗',E:'𝗘',F:'𝗙',G:'𝗚',H:'𝗛',I:'𝗜',J:'𝗝',K:'𝗞',L:'𝗟',M:'𝗠',N:'𝗡',O:'𝗢',P:'𝗣',Q:'𝗤',R:'𝗥',S:'𝗦',T:'𝗧',U:'𝗨',V:'𝗩',W:'𝗪',X:'𝗫',Y:'𝗬',Z:'𝗭',0:'𝟬',1:'𝟭',2:'𝟮',3:'𝟯',4:'𝟰',5:'𝟱',6:'𝟲',7:'𝟳',8:'𝟴',9:'𝟵'}[c]||c)).join('')},
+  {name:"Sans Italic", fn:t=>t.split('').map(c=>({a:'𝘢',b:'𝘣',c:'𝘤',d:'𝘥',e:'𝘦',f:'𝘧',g:'𝘨',h:'𝘩',i:'𝘪',j:'𝘫',k:'𝘬',l:'𝘭',m:'𝘮',n:'𝘯',o:'𝘰',p:'𝘱',q:'𝘲',r:'𝘳',s:'𝘴',t:'𝘵',u:'𝘶',v:'𝘷',w:'𝘸',x:'𝘹',y:'𝘺',z:'𝘻',A:'𝘈',B:'𝘉',C:'𝘊',D:'𝘋',E:'𝘌',F:'𝘍',G:'𝘎',H:'𝘏',I:'𝘐',J:'𝘑',K:'𝘒',L:'𝘓',M:'𝘔',N:'𝘕',O:'𝘖',P:'𝘗',Q:'𝘘',R:'𝘙',S:'𝘚',T:'𝘛',U:'𝘜',V:'𝘝',W:'𝘞',X:'𝘟',Y:'𝘠',Z:'𝘡'}[c]||c)).join('')},
+  {name:"Bubble", fn:t=>t.split('').map(c=>({a:'ⓐ',b:'ⓑ',c:'ⓒ',d:'ⓓ',e:'ⓔ',f:'ⓕ',g:'ⓖ',h:'ⓗ',i:'ⓘ',j:'ⓙ',k:'ⓚ',l:'ⓛ',m:'ⓜ',n:'ⓝ',o:'ⓞ',p:'ⓟ',q:'ⓠ',r:'ⓡ',s:'ⓢ',t:'ⓣ',u:'ⓤ',v:'ⓥ',w:'ⓦ',x:'ⓧ',y:'ⓨ',z:'ⓩ',A:'Ⓐ',B:'Ⓑ',C:'Ⓒ',D:'Ⓓ',E:'Ⓔ',F:'Ⓕ',G:'Ⓖ',H:'Ⓗ',I:'Ⓘ',J:'Ⓙ',K:'Ⓚ',L:'Ⓛ',M:'Ⓜ',N:'Ⓝ',O:'Ⓞ',P:'Ⓟ',Q:'Ⓠ',R:'Ⓡ',S:'Ⓢ',T:'Ⓣ',U:'Ⓤ',V:'Ⓥ',W:'Ⓦ',X:'Ⓧ',Y:'Ⓨ',Z:'Ⓩ',0:'⓪',1:'①',2:'②',3:'③',4:'④',5:'⑤',6:'⑥',7:'⑦',8:'⑧',9:'⑨'}[c]||c)).join('')},
+  {name:"Square", fn:t=>t.split('').map(c=>({a:'🄰',b:'🄱',c:'🄲',d:'🄳',e:'🄴',f:'🄵',g:'🄶',h:'🄷',i:'🄸',j:'🄹',k:'🄺',l:'🄻',m:'🄼',n:'🄽',o:'🄾',p:'🄿',q:'🅀',r:'🅁',s:'🅂',t:'🅃',u:'🅄',v:'🅅',w:'🅆',x:'🅇',y:'🅈',z:'🅉',A:'🄰',B:'🄱',C:'🄲',D:'🄳',E:'🄴',F:'🄵',G:'🄶',H:'🄷',I:'🄸',J:'🄹',K:'🄺',L:'🄻',M:'🄼',N:'🄽',O:'🄾',P:'🄿',Q:'🅀',R:'🅁',S:'🅂',T:'🅃',U:'🅄',V:'🅅',W:'🅆',X:'🅇',Y:'🅈',Z:'🅉'}[c]||c)).join('')},
+  {name:"Parenthesis", fn:t=>t.split('').map(c=>({a:'⒜',b:'⒝',c:'⒞',d:'⒟',e:'⒠',f:'⒡',g:'⒢',h:'⒣',i:'⒤',j:'⒥',k:'⒦',l:'⒧',m:'⒨',n:'⒩',o:'⒪',p:'⒫',q:'⒬',r:'⒭',s:'⒮',t:'⒯',u:'⒰',v:'⒱',w:'⒲',x:'⒳',y:'⒴',z:'⒵',A:'⒜',B:'⒝',C:'⒞',D:'⒟',E:'⒠',F:'⒡',G:'⒢',H:'⒣',I:'⒤',J:'⒥',K:'⒦',L:'⒧',M:'⒨',N:'⒩',O:'⒪',P:'⒫',Q:'⒬',R:'⒭',S:'⒮',T:'⒯',U:'⒰',V:'⒱',W:'⒲',X:'⒳',Y:'⒴',Z:'⒵'}[c]||c)).join('')},
+  {name:"Tiny Small", fn:t=>t.split('').map(c=>({a:'ᵃ',b:'ᵇ',c:'ᶜ',d:'ᵈ',e:'ᵉ',f:'ᶠ',g:'ᵍ',h:'ʰ',i:'ⁱ',j:'ʲ',k:'ᵏ',l:'ˡ',m:'ᵐ',n:'ⁿ',o:'ᵒ',p:'ᵖ',q:'ᵠ',r:'ʳ',s:'ˢ',t:'ᵗ',u:'ᵘ',v:'ᵛ',w:'ʷ',x:'ˣ',y:'ʸ',z:'ᶻ',A:'ᴬ',B:'ᴮ',C:'ᶜ',D:'ᴰ',E:'ᴱ',F:'ᶠ',G:'ᴳ',H:'ᴴ',I:'ᴵ',J:'ᴶ',K:'ᴷ',L:'ᴸ',M:'ᴹ',N:'ᴺ',O:'ᴼ',P:'ᴾ',Q:'ᵠ',R:'ᴿ',S:'ˢ',T:'ᵀ',U:'ᵁ',V:'ⱽ',W:'ᵂ',X:'ˣ',Y:'ʸ',Z:'ᶻ'}[c]||c)).join('')},
+  {name:"Upside Down", fn:t=>t.split('').reverse().map(c=>({a:'ɐ',b:'q',c:'ɔ',d:'p',e:'ǝ',f:'ɟ',g:'ɓ',h:'ʎ',i:'ᴉ',j:'ɾ',k:'ʞ',l:'l',m:'ɯ',n:'u',o:'o',p:'d',q:'b',r:'ɹ',s:'s',t:'ʇ',u:'n',v:'ʌ',w:'ʍ',x:'x',y:'ʎ',z:'z',A:'∀',B:'ᗺ',C:'Ɔ',D:'ᗡ',E:'Ǝ',F:'Ⅎ',G:'⅁',H:'H',I:'I',J:'ſ',K:'ʞ',L:'˥',M:'W',N:'N',O:'O',P:'Ԁ',Q:'Ό',R:'ᴚ',S:'S',T:'⊥',U:'∩',V:'Λ',W:'M',X:'X',Y:'⅄',Z:'Z',0:'0',1:'1',2:'2',3:'3',4:'4',5:'5',6:'6',7:'7',8:'8',9:'9'}[c]||c)).join('')},
+  {name:"Mirror", fn:t=>t.split('').map(c=>({a:'ɒ',b:'d',c:'ɔ',d:'b',e:'ɘ',f:'ʇ',g:'ϱ',h:'ʜ',i:'i',j:'Ⴑ',k:'ʞ',l:'l',m:'m',n:'n',o:'o',p:'q',q:'p',r:'ɿ',s:'ꙅ',t:'ƚ',u:'u',v:'v',w:'w',x:'x',y:'y',z:'z'}[c.toLowerCase()]||c)).join('')},
+  {name:"Zalgo Mini", fn:t=>t.split('').map(c=>c+'̵').join('')},
+  {name:"Double Line", fn:t=>t.split('').map(c=>c+'̳').join('')},
+  {name:"Wave", fn:t=>t.split('').map(c=>c+'̃').join('')},
+  {name:"Aesthetic Stars", fn:t=>'✧･ﾟ: *✧･ﾟ:* '+t+' *:･ﾟ✧*:･ﾟ✧'},
   {name:"Spacious", fn:t=>t.split('').join('  ')},
 ];
 
@@ -127,4 +131,4 @@ let p=0; let iv=setInterval(()=>{p+=Math.random()*20; if(p>=100){p=100;clearInte
 render();
 </script>
 </body>
-  </html>
+                                          </html>
