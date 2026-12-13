@@ -58,7 +58,7 @@ footer{text-align:center;padding:25px;color:#888;border-top:1px solid #333;backg
 
 <section class="hero">
   <h1>FIND YOUR<br><span>PERFECT FONT.</span></h1>
-  <p>Type anything below. It will instantly convert to 26 premium stylish fonts. Copy and paste anywhere - WhatsApp, Instagram, TikTok, Gaming Names!</p>
+  <p>Type anything below. It will instantly convert to 20+ premium stylish fonts. Copy and paste anywhere - WhatsApp, Instagram, TikTok, Gaming Names!</p>
   <div class="type-box"><input id="inputText" value="Sanuka" placeholder="Type your name here..."><button onclick="render()">Convert</button></div>
   <p style="font-size:13px;color:#aaa;margin-top:12px">Try: Your Name, Gaming Name, Bio, Caption</p>
 </section>
@@ -100,14 +100,13 @@ const styles = [
   {name:"Greenish", fn:t=>t.split('').map(c=>({a:'🅰',b:'🅱',c:'🅲',d:'🅳',e:'🅴',f:'🅵',g:'🅶',h:'🅷',i:'🅸',j:'🅹',k:'🅺',l:'🅻',m:'🅼',n:'🅽',o:'🅾',p:'🅿',q:'🆀',r:'🆁',s:'🆂',t:'🆃',u:'🆄',v:'🆅',w:'🆆',x:'🆇',y:'🆈',z:'🆉'}[c.toLowerCase()]||c)).join('︎')},
   {name:"Roadside", fn:t=>t.split('').map(c=>c+'̤').join('')},
   {name:"Beethoven", fn:t=>t.split('').map(c=>({a:'α',b:'в',c:'є',d:'є',e:'є',f:'f',g:'g',h:'h',i:'ι',j:'j',k:'k',l:'l',m:'m',n:'n',o:'σ',p:'p',q:'q',r:'r',s:'ѕ',t:'t',u:'υ',v:'ν',w:'w',x:'x',y:'y',z:'z',A:'α',B:'в',C:'є',D:'є',E:'є',F:'f',G:'g',H:'h',I:'ι',J:'j',K:'k',L:'l',M:'m',N:'n',O:'σ',P:'p',Q:'q',R:'r',S:'ѕ',T:'t',U:'υ',V:'ν',W:'w',X:'x',Y:'y',Z:'z'}[c]||c)).join('')},
-  {name:"Breaks", fn:t=>t.split('').map(c=>c+'⃠').join('')},
   {name:"Bluish", fn:t=>t.split('').map(c=>{const m={a:'Ⓐ',b:'Ⓑ',c:'Ⓒ',d:'Ⓓ',e:'Ⓔ',f:'Ⓕ',g:'Ⓖ',h:'Ⓗ',i:'Ⓘ',j:'Ⓙ',k:'Ⓚ',l:'Ⓛ',m:'Ⓜ',n:'Ⓝ',o:'Ⓞ',p:'Ⓟ',q:'Ⓠ',r:'Ⓡ',s:'Ⓢ',t:'Ⓣ',u:'Ⓤ',v:'Ⓥ',w:'Ⓦ',x:'Ⓧ',y:'Ⓨ',z:'Ⓩ',A:'Ⓐ',B:'Ⓑ',C:'Ⓒ',D:'Ⓓ',E:'Ⓔ',F:'Ⓕ',G:'Ⓖ',H:'Ⓗ',I:'Ⓘ',J:'Ⓚ',K:'Ⓚ',L:'Ⓛ',M:'Ⓜ',N:'Ⓝ',O:'Ⓞ',P:'Ⓟ',Q:'Ⓠ',R:'Ⓡ',S:'Ⓢ',T:'Ⓣ',U:'Ⓤ',V:'Ⓥ',W:'Ⓦ',X:'Ⓧ',Y:'Ⓨ',Z:'Ⓩ'};return m[c]||c;}).join('︎')},
   {name:"Claire", fn:t=>t.split('').map(c=>({a:'ᑕ',b:'ᒪ',c:'ᗩ',d:'I',e:'ᖇ',f:'E',g:'G',h:'H',i:'I',j:'J',k:'K',l:'ᒪ',m:'M',n:'N',o:'O',p:'P',q:'Q',r:'ᖇ',s:'S',t:'T',u:'U',v:'V',w:'W',x:'X',y:'Y',z:'Z'}[c.toUpperCase()]||c)).join('')},
   {name:"Underline", fn:t=>t.split('').map(c=>c+'̲').join('')},
   {name:"Travel", fn:t=>t.split('').map(c=>({a:'Γ',b:'Я',c:'Д',d:'∇',e:'Ξ',f:'Ł',g:'G',h:'H',i:'I',j:'J',k:'K',l:'L',m:'M',n:'N',o:'O',p:'P',q:'Q',r:'Я',s:'S',t:'T',u:'U',v:'V',w:'W',x:'X',y:'Y',z:'Z',A:'Γ',B:'Я',C:'Д',D:'∇',E:'Ξ',F:'Ł',G:'G',H:'H',I:'I',J:'J',K:'K',L:'L',M:'M',N:'N',O:'O',P:'P',Q:'Q',R:'Я',S:'S',T:'T',U:'U',V:'V',W:'W',X:'X',Y:'Y',Z:'Z'}[c]||c)).join('')},
   {name:"Goddess", fn:t=>t.split('').map(c=>({a:'Ｇ',b:'✿',c:'d',d:'d',e:'㉫',f:'＄',g:'＄',h:'h',i:'i',j:'j',k:'k',l:'l',m:'m',n:'n',o:'o',p:'p',q:'q',r:'r',s:'＄',t:'t',u:'u',v:'v',w:'w',x:'x',y:'y',z:'z'}[c.toLowerCase()]||c)).join('')},
   {name:"Tomorrow", fn:t=>t.split('').map(c=>({a:'†',b:'◎',c:'η',d:'◎',e:'ґ',f:'ґ',g:'◎',h:'ẘ',i:'◎',j:'j',k:'k',l:'l',m:'m',n:'n',o:'◎',p:'p',q:'q',r:'ґ',s:'s',t:'†',u:'υ',v:'v',w:'ẘ',x:'x',y:'y',z:'z'}[c.toLowerCase()]||c)).join('')},
-  {name:"Mellow", fn:t=>t.split('').map(c=>({a:'爪',b:'モ',c:'ㄥ',d:'ㄥ',e:'ㄥ',f:'ㄥ',g:'ㄥ',h:'ㄥ',i:'ㄥ',j:'ㄥ',k:'ㄥ',l:'ㄥ',m:'モ',n:'ㄥ',o:'口',p:'ㄥ',q:'ㄥ',r:'ㄥ',s:'ㄥ',t:'ㄥ',u:'山',v:'ㄥ',w:'山',x:'x',y:'y',z:'z'}[c.toLowerCase()]||c)).join('')},
+  {name:"Mellow", fn:t=>t.split('').map(c=>({a:''丹,b:'乃',c:'匚',d:'刀',e:'モ',f:'下',g:'ム',h:'卄',i:'工',j:'Ｊ',k:'Ｋ',l:'ㄥ',m:'爪',n:'れ',o:'口',p:'ㄗ',q:'Ｑ',r:'尺',s:'Ｓ',t:'匕',u:'∪',v:'∨',w:'山',x:'メ',y:'ㄚ',z:'乙'}[c.toLowerCase()]||c)).join('')},
   {name:"Spacious", fn:t=>t.split('').join('  ')},
 ];
 
